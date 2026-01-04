@@ -1,0 +1,2 @@
+# BEKZDOJON.html
+dadam haqida
